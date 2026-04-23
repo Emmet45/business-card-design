@@ -1,0 +1,25 @@
+
+body{
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+
+.card {
+  background: rgb(255, 192, 255);
+  display:flex;
+  justify-content: space-evenly;
+  width:450px;
+  align-items: center;
+  padding:20px;
+  border-bottom: 3px solid grey;
+  border-radius: 10px;
+  line-height: 0.6;
+  margin: 0 auto;
+}
+img {
+  width:150px;
+  border-radius:10px;
+}
